@@ -1,77 +1,29 @@
-# Hi 👋 I'm Abdelrahman Ahmed  
+Hi, I'm Abdelrahman Ahmed 👋
+Software Engineer | Mobile & Full-Stack Developer
+I build complete software solutions — mobile applications, web platforms, backend systems, and intelligent, connected software — from system analysis and architecture to implementation, testing, deployment, and maintenance.
+📍 Aswan, Egypt · 📧 abdokhater2000@gmail.com
 
-## 🚀 Flutter Developer  
+🚀 Featured Work
+📱 Daffa — Boat & Water-Activity Booking
+Production cross-platform Flutter application for discovering and booking boats and water activities across Egypt, with verified providers, real-time availability, and booking management. Contributed to the v1.0.0 release.
+App Store: https://apps.apple.com/eg/app/daffa/id6795246005
+Tech: Flutter · Dart · REST APIs · State Management · Authentication
+🏭 Machinify — Machine Failure Prediction System
+Graduation project: a predictive-maintenance system that monitors industrial machines in real time and predicts possible failures, with health classification and Remaining Useful Life (RUL) estimation.
+Tech: ESP32 · FreeRTOS · Flutter · React · Node.js · MongoDB · FastAPI · Machine Learning
 
-I build cross-platform mobile applications using **Flutter**, integrating **REST APIs** and **Firebase** to deliver scalable and high-performance apps.  
-
----
-
-## 💡 About Me  
-- 🎓 Computer Science Student (GPA: 3.75)  
-- 📱 Specialized in Flutter mobile development  
-- 🔗 Experienced with REST API integration (Flask, Firebase)  
-- ⚙️ Strong understanding of state management (BLoC)  
-- 🚀 Passionate about building real-world scalable applications  
-
----
-
-## 🛠 Tech Stack  
-
-**Mobile Development:**  
-- Flutter & Dart  
-
-**Backend & APIs:**  
-- Flask, Django  
-- REST APIs  
-
-**Tools & Technologies:**  
-- Firebase (Auth, Firestore)  
-- Git & GitHub  
-- Linux  
-- Agile / Scrum  
-
----
-
-## 📌 Featured Projects  
-
-### 📱 Task Management App (Flutter + Flask)  
-- Full-stack mobile application  
-- REST API integration  
-- Authentication & CRUD operations  
-- Clean architecture  
-
----
-
-### 📰 News App (Flutter)  
-- Fetches real-time news from APIs  
-- Dynamic UI updates  
-- State management implementation  
-
----
-
-### 🛒 Fruit Ordering App (Flutter + Firebase)  
-- Firebase Authentication  
-- Firestore real-time database  
-- Responsive UI  
-
----
-
-### 🇯🇵 Language Learning App (Flutter)  
-- Interactive lessons and quizzes  
-- Structured learning experience  
-
----
-
-## 📈 GitHub Stats  
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdoahmed2004&show_icons=true)
-
----
-
-## 📫 Contact Me  
-
-- 📧 Email: abdokhater2000@gmail.com  
-
----
-
-⭐ Always learning, building, and improving!
+🛠 What I Work With
+Mobile: Flutter, Dart, BLoC / Cubit, REST API integration, app-store publishing
+Frontend: React, JavaScript, HTML, CSS, responsive design, admin dashboards
+Backend: Node.js, Python, Django, Flask, FastAPI, REST API design, authentication
+Databases & Tools: MongoDB, Firebase, Git & GitHub, Linux
+Also: IoT & embedded systems (ESP32, FreeRTOS), software testing, system integration
+🎓 Background
+Software Engineering graduate, AAST (Software Engineering Department)
+Flutter Developer at Daffa · Main Tutor at iSchool
+Mobile Development Team Head, Google Developer Groups (GDG)
+ICPC problem-solving mentor · ECPC finalist (three times)
+📫 Contact
+Email: abdokhater2000@gmail.com
+GitHub: https://github.com/abdoahmed2004
+Open to freelance projects, startup work, and software engineering roles — especially mobile and full-stack products that need to go from idea to production.
