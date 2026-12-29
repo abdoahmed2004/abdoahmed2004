@@ -38,6 +38,7 @@ Graduation project: a predictive-maintenance system that monitors industrial mac
 
 ## 📫 Contact
 
+- **Portfolio:** https://abdelrahman-portfolio-ashen.vercel.app
 - **Email:** abdokhater2000@gmail.com
 - **GitHub:** https://github.com/abdoahmed2004
 
